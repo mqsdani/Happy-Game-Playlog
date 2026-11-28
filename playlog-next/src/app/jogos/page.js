@@ -12,7 +12,7 @@ export default function Jogos() {
   useEffect(() => {
     async function carregarJogos() {
       try {
-         let resposta = await fetch('/api/jogos');
+        let resposta = await fetch('/api/jogos');
         if (!resposta.ok) {
           resposta = await fetch('/data/jogos.json');
         }
@@ -63,7 +63,7 @@ export default function Jogos() {
           <GameCard key={jogo.id} jogo={jogo} />
         ))}
       </section>
-            {!carregando && jogosVisiveis.length === 0 && !erro && (
+      {!carregando && jogosVisiveis.length === 0 && !erro && (
         <p className="text-zinc-400 mt-6">Nenhum jogo encontrado.</p>
       )}
     </main>
