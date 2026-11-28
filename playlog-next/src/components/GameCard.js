@@ -30,7 +30,7 @@ export default function GameCard({ jogo }) {
 
                 <div className="mt-auto pt-4 flex items-center justify-between">
                     <span className="text-white font-semibold">
-                        {jogo.preco ?? 'Fora da Steam'}
+                                   {jogo.preco ?? (jogo.linkSteam ? 'Em breve' : 'Fora da Steam')}
                     </span>
 
                     {jogo.linkSteam && (
