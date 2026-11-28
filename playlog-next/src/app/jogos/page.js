@@ -11,7 +11,10 @@ export default function Jogos() {
   useEffect(() => {
     async function carregarJogos() {
       try {
-        const resposta = await fetch('/data/jogos.json');
+         let resposta = await fetch('/api/jogos');
+        if (!resposta.ok) {
+          resposta = await fetch('/data/jogos.json');
+        }
         if (!resposta.ok) {
           throw new Error('Não foi possível carregar os jogos.');
         }
