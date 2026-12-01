@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* Cores do PlayLog (as mesmas do site em HTML/CSS) */
+@theme {
+  --color-roxo: #c228ff;
+  --color-roxo-escuro: #a010d8;
+  --color-roxo-profundo: #8a0cbd;
+  --color-verde: #59ff00;
+  --color-fundo: #131314;
+  --color-painel: #1f2225;
+  --color-texto: #babbbb;
+  --color-erro: #ff6b81;
+  --font-sans: Arial, Helvetica, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-fundo);
+    color: var(--color-texto);
+    font-family: var(--font-sans);
+  }
+}
