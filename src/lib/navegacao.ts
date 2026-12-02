@@ -1,5 +1,5 @@
 // Itens do menu lateral. Para incluir uma pagina nova no menu, basta acrescentar uma linha aqui.
-export type ChaveIcone = "inicio" | "jogos" | "listas" | "perfil" | "cadastro";
+export type ChaveIcone = "inicio" | "jogos" | "listas" | "perfil" | "cadastro" | "sobre";
 
 export interface ItemMenu {
   href: string;
@@ -13,6 +13,7 @@ export const MENU: ItemMenu[] = [
   { href: "/listas", rotulo: "Listas", icone: "listas" },
   { href: "/perfil", rotulo: "Perfil", icone: "perfil" },
   { href: "/cadastro", rotulo: "Cadastro", icone: "cadastro" },
+  { href: "/sobre", rotulo: "Sobre", icone: "sobre" },
 ];
 
 export function paginaAtiva(caminho: string, href: string): boolean {

@@ -3,25 +3,25 @@ import Link from 'next/link';
 
 export default function Sobre() {
   return (
-    <main className="p-8 text-white" id="conteudo">
+      <div className="p-8 text-white">
       <div className="max-w-4xl mx-auto">
 
         <nav aria-label="Você está em" className="mb-6">
           <ol className="flex items-center gap-2 text-sm text-zinc-400">
             <li>
-              <Link href="/" className="hover:text-pink-500">
+              <Link href="/" className="hover:text-roxo">
                 Início
               </Link>
             </li>
             <li aria-hidden="true">/</li>
-            <li className="text-pink-500" aria-current="page">
+            <li className="text-roxo" aria-current="page">
               Sobre
             </li>
           </ol>
         </nav>
 
         <h1 className="text-3xl font-bold mb-8">
-          Sobre o <span className="text-pink-500">PlayLog</span>
+          Sobre o <span className="text-roxo">PlayLog</span>
         </h1>
 
         <section className="mb-8">
@@ -62,11 +62,11 @@ export default function Sobre() {
           </p>
         </section>
 
-        <p className="text-center text-pink-500 font-bold text-lg mt-10">
+        <p className="text-center text-roxo font-bold text-lg mt-10">
           Descubra. Jogue. Compartilhe.
         </p>
 
       </div>
-    </main>
+    </div>
   );
 }
