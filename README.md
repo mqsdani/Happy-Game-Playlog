@@ -1,41 +1,51 @@
-PlayLog | Happy Game – Fase 4
+# PlayLog | Happy Game – Fase 4
 
-Plataforma web para a comunidade gamer, com foco em jogos desenvolvidos no Brasil. Nesta fase, o PlayLog foi reconstruído em Next.js (App Router) com Tailwind CSS v4, componentes reutilizáveis e dados dinâmicos buscados na Steam.
+Plataforma web para a comunidade gamer, com foco em jogos desenvolvidos no Brasil. Nesta fase, o PlayLog foi reconstruído em **Next.js (App Router)** com **Tailwind CSS v4**, componentes reutilizáveis e dados dinâmicos buscados na **Steam**.
 
 Projeto acadêmico do curso de Sistemas de Informação da FIAP.
 
-Repositório: https://github.com/mqsdani/Happy-Game-Playlog (branch fase-4)
-Vídeo do pitch: https://youtu.be/UqCA-b5kk48
-Como rodar
+- Repositório: https://github.com/mqsdani/Happy-Game-Playlog (branch `fase-4`)
+- Vídeo do pitch: https://youtu.be/UqCA-b5kk48
 
-Requer Node.js 20.9 ou mais novo (https://nodejs.org).
+## Como rodar
+
+Requer **Node.js 20.9 ou mais novo** (https://nodejs.org).
 
 Na pasta do projeto, abra o terminal e rode:
 
+```
 npm install        # baixa as bibliotecas (só na primeira vez)
 npm run dev        # liga o site
+```
 
-Depois abra http://localhost:3000 no navegador.
+Depois abra **http://localhost:3000** no navegador.
 
 Para a versão de produção:
 
+```
 npm run build
 npm run start
+```
 
-Atenção: a página Jogos busca o preço e a descrição dos jogos na Steam, por isso precisa de internet. Sem conexão, os jogos aparecem com os dados do arquivo local (public/data/jogos.json), sem preço e descrição.
+> **Atenção:** a página Jogos busca o preço e a descrição dos jogos na Steam, por isso precisa de **internet**. Sem conexão, os jogos aparecem com os dados do arquivo local (`public/data/jogos.json`), sem preço e descrição.
 
-O site não abre clicando em um arquivo HTML: é um projeto Next.js e precisa ser ligado com os comandos acima.
+> O site não abre clicando em um arquivo HTML: é um projeto Next.js e precisa ser ligado com os comandos acima.
 
-Páginas
-Página	Rota	Conteúdo
-Início	/	Boas-vindas e os quatro jogos mais bem avaliados
-Jogos	/jogos	Catálogo dos 17 jogos brasileiros com dados da Steam, busca e ordenação
-Perfil	/perfil	Nome do usuário cadastrado, estatísticas e barra de XP e nível
-Cadastro	/cadastro	Formulário com validação e força da senha
-Sucesso	/sucesso	Confirmação do cadastro
-Sobre	/sobre	Apresentação do projeto
-Listas	/listas	Estrutura criada ("Em construção")
-Estrutura
+## Páginas
+
+| Página | Rota | Conteúdo |
+|---|---|---|
+| Início | `/` | Boas-vindas e os quatro jogos mais bem avaliados |
+| Jogos | `/jogos` | Catálogo dos 17 jogos brasileiros com dados da Steam, busca e ordenação |
+| Perfil | `/perfil` | Nome do usuário cadastrado, estatísticas e barra de XP e nível |
+| Cadastro | `/cadastro` | Formulário com validação e força da senha |
+| Sucesso | `/sucesso` | Confirmação do cadastro |
+| Sobre | `/sobre` | Apresentação do projeto |
+| Listas | `/listas` | Estrutura criada ("Em construção") |
+
+## Estrutura
+
+```
 src/
   app/
     layout.tsx              layout raiz (usa o AppShell)
@@ -72,17 +82,20 @@ public/
   data/jogos.json           catálogo próprio dos 17 jogos
   capas/                    capas usadas nos cards
   assets/                   imagens (capas, logos, avatar)
-Dados dos jogos
+```
 
-O catálogo próprio (public/data/jogos.json) guarda os 17 jogos brasileiros com título, capa, gêneros, nota e o código de cada jogo na Steam (steamAppId). A rota /api/jogos roda no servidor do Next.js, busca na Steam a descrição e o preço em reais e devolve a lista completa à página. A rota existe porque o navegador não pode consultar a Steam diretamente (bloqueio de CORS).
+## Dados dos jogos
 
-Cores (Tailwind)
+O catálogo próprio (`public/data/jogos.json`) guarda os 17 jogos brasileiros com título, capa, gêneros, nota e o código de cada jogo na Steam (`steamAppId`). A rota `/api/jogos` roda no servidor do Next.js, busca na Steam a descrição e o preço em reais e devolve a lista completa à página. A rota existe porque o navegador não pode consultar a Steam diretamente (bloqueio de CORS).
 
-bg-fundo (#131314), bg-painel (#1f2225), text-texto (#babbbb), text-roxo / bg-roxo (#c228ff), text-verde (#59ff00), text-erro (#ff6b81). Estão definidas em src/app/globals.css.
+## Cores (Tailwind)
 
-Equipe
-Arthur Danta Gonzales Felix – RM 576865
-Daniela Peres Marques Silveira – RM 575882
-Fabien Jean Benjamin Grolleau Lucena – RM 576715
-Pedro de Azevedo Melo Goncalves – RM 576401
-Vitor de Oliveira Rosas – RM 576045
+`bg-fundo` (#131314), `bg-painel` (#1f2225), `text-texto` (#babbbb), `text-roxo` / `bg-roxo` (#c228ff), `text-verde` (#59ff00), `text-erro` (#ff6b81). Estão definidas em `src/app/globals.css`.
+
+## Equipe
+
+- Arthur Danta Gonzales Felix – RM 576865
+- Daniela Peres Marques Silveira – RM 575882
+- Fabien Jean Benjamin Grolleau Lucena – RM 576715
+- Pedro de Azevedo Melo Goncalves – RM 576401
+- Vitor de Oliveira Rosas – RM 576045
